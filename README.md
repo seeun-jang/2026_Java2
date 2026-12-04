@@ -37,7 +37,7 @@ book_management/
 └── view/BookSearchPan.java, center/
 ```
 
-> DB 접속 정보는 수업용 로컬 Oracle XE(`localhost:1521/xe`) 기준입니다.
+> DB 계정과 비밀번호는 코드에 적지 않고 환경 변수로 넣습니다. IntelliJ의 **Run → Edit Configurations → Environment variables**에 `DB_USER=계정이름;DB_PASSWORD=비밀번호`를 넣고 실행하세요. 접속 주소는 로컬 Oracle XE(`localhost:1521/xe`)입니다.
 
 ## ▶️ 실행 방법
 
