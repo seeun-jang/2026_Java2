@@ -7,8 +7,9 @@ import java.sql.SQLException;
 public class JDBCConnecter {
     private static final String DRIVER_PATH="oracle.jdbc.driver.OracleDriver";
     private static final String URL="jdbc:oracle:thin:@localhost:1521/xe";
-    private static final String USER_NAME="C##AISOFT";
-    private static final String PASSWORD="1234";
+    // DB 계정 정보는 코드에 적지 않고 환경 변수 DB_USER, DB_PASSWORD로 넣습니다.
+    private static final String USER_NAME=System.getenv("DB_USER");
+    private static final String PASSWORD=System.getenv("DB_PASSWORD");
     private static Connection con;
 
     public static Connection getConnection() {
