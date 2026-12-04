@@ -11,9 +11,10 @@ public class BookRepository {
     private static final String URL =
             "jdbc:oracle:thin:@localhost:1521:XE";
 
-    private static final String USER = "C##AISOFT";
+    // DB 계정 정보는 코드에 적지 않고 환경 변수 DB_USER, DB_PASSWORD로 넣습니다.
+    private static final String USER = System.getenv("DB_USER");
 
-    private static final String PASSWORD = "1234";
+    private static final String PASSWORD = System.getenv("DB_PASSWORD");
 
 
     public ArrayList<Book> select(String searchWord, int searchType) {
